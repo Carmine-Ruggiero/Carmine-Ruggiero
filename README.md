@@ -20,7 +20,7 @@ AI Full Stack Developer · Oct 2026 - Mar 2027
 | Meteo App | Weather, forecast chart and city info, built with React |
 | EpiBooks | Fantasy book catalogue with sorting by title and price |
 | Netflix clone | TV Shows page with poster rows, built with React |
-| Pokémon app | Searches a Pokémon using PokéAPI |
+
  
 ## Tech Stack
  
