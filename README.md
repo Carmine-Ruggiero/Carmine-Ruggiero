@@ -1,4 +1,4 @@
-# Hi, I'm Carmine 🚀 
+# Hi, I'm Carmine  🚀 
  
 I'm studying as an **AI Full Stack Developer** at **EPICODE Institute of Technology** (Oct 2026 - Mar 2027). I like turning what I learn into real, working apps.
  
